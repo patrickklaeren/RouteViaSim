@@ -43,7 +43,12 @@ jobs:
       - name: Check the built container
         run: |
           docker run --detach --name routeviasim -p 127.0.0.1:5188:8080 "$IMAGE:sha-$GITHUB_SHA"
-          curl --fail --silent --show-error --retry 5 --retry-connrefused http://127.0.0.1:5188/ | grep -F 'RouteViaSim'
+          curl --fail --silent --show-error --retry 10 --retry-delay 1 --retry-all-errors \
+            http://127.0.0.1:5188/ --output "$RUNNER_TEMP/routeviasim.html" || {
+              docker logs routeviasim
+              exit 1
+            }
+          grep -F 'RouteViaSim' "$RUNNER_TEMP/routeviasim.html"
           curl --fail --silent --show-error http://127.0.0.1:5188/atlas.json --output /dev/null
 
       - name: Sign in to GitHub Container Registry
