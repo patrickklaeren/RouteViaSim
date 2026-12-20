@@ -1,0 +1,1842 @@
+{
+  "VECC": {
+    "city": "Kolkata",
+    "name": "Netaji Subhash Chandra Bose International Airport",
+    "country": "IN"
+  },
+  "KDEN": {
+    "city": "Denver",
+    "name": "Denver International Airport",
+    "country": "US"
+  },
+  "OTHH": {
+    "city": "Doha",
+    "name": "Hamad International Airport",
+    "country": "QA"
+  },
+  "KMSN": {
+    "city": "Madison",
+    "name": "Dane County Regional Truax Field",
+    "country": "US"
+  },
+  "KROA": {
+    "city": "Roanoke",
+    "name": "Roanoke–Blacksburg Regional Airport",
+    "country": "US"
+  },
+  "WSSL": {
+    "city": "Seletar",
+    "name": "Seletar Airport",
+    "country": "SG"
+  },
+  "LGRP": {
+    "city": "Rodes Island",
+    "name": "Diagoras Airport",
+    "country": "GR"
+  },
+  "EGLL": {
+    "city": "London",
+    "name": "London Heathrow Airport",
+    "country": "GB"
+  },
+  "EGCN": {
+    "city": "Doncaster",
+    "name": "Robin Hood Doncaster Sheffield Airport",
+    "country": "GB"
+  },
+  "SPQU": {
+    "city": "Arequipa",
+    "name": "Rodríguez Ballón International Airport",
+    "country": "PE"
+  },
+  "EGGD": {
+    "city": "Bristol",
+    "name": "Bristol Airport",
+    "country": "GB"
+  },
+  "LFBO": {
+    "city": "Toulouse/Blagnac",
+    "name": "Toulouse-Blagnac Airport",
+    "country": "FR"
+  },
+  "WBKK": {
+    "city": "Kota Kinabalu",
+    "name": "Kota Kinabalu International Airport",
+    "country": "MY"
+  },
+  "EDJA": {
+    "city": "Memmingen",
+    "name": "Memmingen Allgau Airport",
+    "country": "DE"
+  },
+  "KBUR": {
+    "city": "Burbank",
+    "name": "Bob Hope Airport",
+    "country": "US"
+  },
+  "KSDF": {
+    "city": "Louisville",
+    "name": "Louisville Muhammad Ali International Airport",
+    "country": "US"
+  },
+  "KPHL": {
+    "city": "Philadelphia",
+    "name": "Philadelphia International Airport",
+    "country": "US"
+  },
+  "KIAH": {
+    "city": "Houston",
+    "name": "George Bush Intercontinental Houston Airport",
+    "country": "US"
+  },
+  "EDDW": {
+    "city": "Bremen",
+    "name": "Bremen Airport",
+    "country": "DE"
+  },
+  "UWGG": {
+    "city": "Nizhny Novgorod",
+    "name": "Nizhny Novgorod Strigino International Airport",
+    "country": "RU"
+  },
+  "KFLL": {
+    "city": "Fort Lauderdale",
+    "name": "Fort Lauderdale Hollywood International Airport",
+    "country": "US"
+  },
+  "VHHH": {
+    "city": "Hong Kong",
+    "name": "Hong Kong International Airport",
+    "country": "HK"
+  },
+  "RJOA": {
+    "city": "Hiroshima",
+    "name": "Hiroshima Airport",
+    "country": "JP"
+  },
+  "WBKL": {
+    "city": "Labuan",
+    "name": "Labuan Airport",
+    "country": "MY"
+  },
+  "LEPA": {
+    "city": "Palma De Mallorca",
+    "name": "Palma de Mallorca Airport",
+    "country": "ES"
+  },
+  "LIPZ": {
+    "city": "Venice",
+    "name": "Venice Marco Polo Airport",
+    "country": "IT"
+  },
+  "KSJC": {
+    "city": "San Jose",
+    "name": "Norman Y. Mineta San Jose International Airport",
+    "country": "US"
+  },
+  "KSGF": {
+    "city": "Springfield",
+    "name": "Springfield Branson National Airport",
+    "country": "US"
+  },
+  "EICK": {
+    "city": "Cork",
+    "name": "Cork Airport",
+    "country": "IE"
+  },
+  "LPPT": {
+    "city": "Lisbon",
+    "name": "Humberto Delgado Airport (Lisbon Portela Airport)",
+    "country": "PT"
+  },
+  "RCKH": {
+    "city": "Kaohsiung (Xiaogang)",
+    "name": "Kaohsiung International Airport",
+    "country": "TW"
+  },
+  "GMTT": {
+    "city": "Tangier",
+    "name": "Tangier Ibn Battouta Airport",
+    "country": "MA"
+  },
+  "VTBD": {
+    "city": "Bangkok",
+    "name": "Don Mueang International Airport",
+    "country": "TH"
+  },
+  "GCLP": {
+    "city": "Gran Canaria Island",
+    "name": "Gran Canaria Airport",
+    "country": "ES"
+  },
+  "RKSS": {
+    "city": "Seoul",
+    "name": "Gimpo International Airport",
+    "country": "KR"
+  },
+  "LMML": {
+    "city": "Valletta",
+    "name": "Malta International Airport",
+    "country": "MT"
+  },
+  "YMML": {
+    "city": "Melbourne",
+    "name": "Melbourne International Airport",
+    "country": "AU"
+  },
+  "LOWK": {
+    "city": "Klagenfurt am Wörthersee",
+    "name": "Klagenfurt Airport",
+    "country": "AT"
+  },
+  "ENZV": {
+    "city": "Stavanger",
+    "name": "Stavanger Airport, Sola",
+    "country": "NO"
+  },
+  "RCMQ": {
+    "city": "Taichung (Qingshui)",
+    "name": "Taichung International Airport / Ching Chuang Kang Air Base",
+    "country": "TW"
+  },
+  "ZUCK": {
+    "city": "Chongqing",
+    "name": "Chongqing Jiangbei International Airport",
+    "country": "CN"
+  },
+  "EETN": {
+    "city": "Tallinn",
+    "name": "Lennart Meri Tallinn Airport",
+    "country": "EE"
+  },
+  "EDDK": {
+    "city": "Cologne",
+    "name": "Cologne Bonn Airport",
+    "country": "DE"
+  },
+  "ESDF": {
+    "city": "Ronneby",
+    "name": "Ronneby Airport",
+    "country": "SE"
+  },
+  "KLAX": {
+    "city": "Los Angeles",
+    "name": "Los Angeles International Airport",
+    "country": "US"
+  },
+  "NZWN": {
+    "city": "Wellington",
+    "name": "Wellington International Airport",
+    "country": "NZ"
+  },
+  "UDYZ": {
+    "city": "Yerevan",
+    "name": "Zvartnots International Airport",
+    "country": "AM"
+  },
+  "KTOL": {
+    "city": "Toledo",
+    "name": "Eugene F. Kranz Toledo Express Airport",
+    "country": "US"
+  },
+  "LEMH": {
+    "city": "Menorca Island",
+    "name": "Menorca Airport",
+    "country": "ES"
+  },
+  "SLVR": {
+    "city": "Santa Cruz",
+    "name": "Viru Viru International Airport",
+    "country": "BO"
+  },
+  "OMAA": {
+    "city": "Abu Dhabi",
+    "name": "Abu Dhabi International Airport",
+    "country": "AE"
+  },
+  "WMKK": {
+    "city": "Kuala Lumpur",
+    "name": "Kuala Lumpur International Airport",
+    "country": "MY"
+  },
+  "ENBO": {
+    "city": "Bodø",
+    "name": "Bodø Airport",
+    "country": "NO"
+  },
+  "KTUL": {
+    "city": "Tulsa",
+    "name": "Tulsa International Airport",
+    "country": "US"
+  },
+  "EIDW": {
+    "city": "Dublin",
+    "name": "Dublin Airport",
+    "country": "IE"
+  },
+  "LEBL": {
+    "city": "Barcelona",
+    "name": "Josep Tarradellas Barcelona-El Prat Airport",
+    "country": "ES"
+  },
+  "KGEG": {
+    "city": "Spokane",
+    "name": "Spokane International Airport",
+    "country": "US"
+  },
+  "LIME": {
+    "city": "Milan",
+    "name": "Milan Bergamo Airport",
+    "country": "IT"
+  },
+  "YSCB": {
+    "city": "Canberra",
+    "name": "Canberra International Airport",
+    "country": "AU"
+  },
+  "KBNA": {
+    "city": "Nashville",
+    "name": "Nashville International Airport",
+    "country": "US"
+  },
+  "KSWF": {
+    "city": "Newburgh",
+    "name": "New York Stewart International Airport",
+    "country": "US"
+  },
+  "KLAS": {
+    "city": "Las Vegas",
+    "name": "McCarran International Airport",
+    "country": "US"
+  },
+  "KSBA": {
+    "city": "Santa Barbara",
+    "name": "Santa Barbara Municipal Airport",
+    "country": "US"
+  },
+  "EGGW": {
+    "city": "London",
+    "name": "London Luton Airport",
+    "country": "GB"
+  },
+  "LOWS": {
+    "city": "Salzburg",
+    "name": "Salzburg Airport",
+    "country": "AT"
+  },
+  "UAII": {
+    "city": "Shymkent",
+    "name": "Shymkent Airport",
+    "country": "KZ"
+  },
+  "KPHX": {
+    "city": "Phoenix",
+    "name": "Phoenix Sky Harbor International Airport",
+    "country": "US"
+  },
+  "YMAV": {
+    "city": "Melbourne",
+    "name": "Avalon Airport",
+    "country": "AU"
+  },
+  "LGKO": {
+    "city": "Kos Island",
+    "name": "Kos Airport",
+    "country": "GR"
+  },
+  "KDFW": {
+    "city": "Dallas-Fort Worth",
+    "name": "Dallas Fort Worth International Airport",
+    "country": "US"
+  },
+  "LIMJ": {
+    "city": "Genova",
+    "name": "Genoa Cristoforo Colombo Airport",
+    "country": "IT"
+  },
+  "YBCG": {
+    "city": "Gold Coast",
+    "name": "Gold Coast Airport",
+    "country": "AU"
+  },
+  "LJLJ": {
+    "city": "Ljubljana",
+    "name": "Ljubljana Jože Pučnik Airport",
+    "country": "SI"
+  },
+  "EKBI": {
+    "city": "Billund",
+    "name": "Billund Airport",
+    "country": "DK"
+  },
+  "EPWR": {
+    "city": "Wrocław",
+    "name": "Copernicus Wrocław Airport",
+    "country": "PL"
+  },
+  "CYWG": {
+    "city": "Winnipeg",
+    "name": "Winnipeg / James Armstrong Richardson International Airport",
+    "country": "CA"
+  },
+  "GABS": {
+    "city": "Bamako",
+    "name": "Modibo Keita International Airport",
+    "country": "ML"
+  },
+  "GVNP": {
+    "city": "Praia",
+    "name": "Praia International Airport",
+    "country": "CV"
+  },
+  "KDAL": {
+    "city": "Dallas",
+    "name": "Dallas Love Field",
+    "country": "US"
+  },
+  "KCMH": {
+    "city": "Columbus",
+    "name": "John Glenn Columbus International Airport",
+    "country": "US"
+  },
+  "LFOB": {
+    "city": "Beauvais",
+    "name": "Paris Beauvais Tillé Airport",
+    "country": "FR"
+  },
+  "KCVG": {
+    "city": "Cincinnati / Covington",
+    "name": "Cincinnati Northern Kentucky International Airport",
+    "country": "US"
+  },
+  "EPKT": {
+    "city": "Katowice",
+    "name": "Katowice International Airport",
+    "country": "PL"
+  },
+  "UMKK": {
+    "city": "Kaliningrad",
+    "name": "Khrabrovo Airport",
+    "country": "RU"
+  },
+  "EINN": {
+    "city": "Shannon",
+    "name": "Shannon Airport",
+    "country": "IE"
+  },
+  "EPWA": {
+    "city": "Warsaw",
+    "name": "Warsaw Chopin Airport",
+    "country": "PL"
+  },
+  "KORF": {
+    "city": "Norfolk",
+    "name": "Norfolk International Airport",
+    "country": "US"
+  },
+  "VOBL": {
+    "city": "Bangalore",
+    "name": "Kempegowda International Airport",
+    "country": "IN"
+  },
+  "KPIT": {
+    "city": "Pittsburgh",
+    "name": "Pittsburgh International Airport",
+    "country": "US"
+  },
+  "LIML": {
+    "city": "Milan",
+    "name": "Milano Linate Airport",
+    "country": "IT"
+  },
+  "LOWW": {
+    "city": "Vienna",
+    "name": "Vienna International Airport",
+    "country": "AT"
+  },
+  "LFLB": {
+    "city": "Chambéry/Aix-les-Bains",
+    "name": "Chambéry-Savoie Airport",
+    "country": "FR"
+  },
+  "LOWG": {
+    "city": "Graz (Feldkirchen bei Graz)",
+    "name": "Graz Airport",
+    "country": "AT"
+  },
+  "VTBS": {
+    "city": "Bangkok",
+    "name": "Suvarnabhumi Airport",
+    "country": "TH"
+  },
+  "KRSW": {
+    "city": "Fort Myers",
+    "name": "Southwest Florida International Airport",
+    "country": "US"
+  },
+  "KSFO": {
+    "city": "San Francisco",
+    "name": "San Francisco International Airport",
+    "country": "US"
+  },
+  "MMTJ": {
+    "city": "Tijuana",
+    "name": "General Abelardo L. Rodríguez International Airport",
+    "country": "MX"
+  },
+  "KGRR": {
+    "city": "Grand Rapids",
+    "name": "Gerald R. Ford International Airport",
+    "country": "US"
+  },
+  "LPPR": {
+    "city": "Porto",
+    "name": "Francisco de Sá Carneiro Airport",
+    "country": "PT"
+  },
+  "RJFF": {
+    "city": "Fukuoka",
+    "name": "Fukuoka Airport",
+    "country": "JP"
+  },
+  "ENBR": {
+    "city": "Bergen",
+    "name": "Bergen Airport, Flesland",
+    "country": "NO"
+  },
+  "ENGM": {
+    "city": "Oslo",
+    "name": "Oslo Airport, Gardermoen",
+    "country": "NO"
+  },
+  "UKKK": {
+    "city": "Kiev",
+    "name": "Kiev Zhuliany International Airport",
+    "country": "UA"
+  },
+  "KALB": {
+    "city": "Albany",
+    "name": "Albany International Airport",
+    "country": "US"
+  },
+  "EYKA": {
+    "city": "Kaunas",
+    "name": "Kaunas International Airport",
+    "country": "LT"
+  },
+  "GMME": {
+    "city": "Rabat",
+    "name": "Rabat-Salé Airport",
+    "country": "MA"
+  },
+  "EDDS": {
+    "city": "Stuttgart",
+    "name": "Stuttgart Airport",
+    "country": "DE"
+  },
+  "MROC": {
+    "city": "San José (Alajuela)",
+    "name": "Juan Santamaría International Airport",
+    "country": "CR"
+  },
+  "NTAA": {
+    "city": "Papeete",
+    "name": "Faa'a International Airport",
+    "country": "PF"
+  },
+  "ULLI": {
+    "city": "St. Petersburg",
+    "name": "Pulkovo Airport",
+    "country": "RU"
+  },
+  "OMSJ": {
+    "city": "Sharjah",
+    "name": "Sharjah International Airport",
+    "country": "AE"
+  },
+  "EDDP": {
+    "city": "Leipzig",
+    "name": "Leipzig/Halle Airport",
+    "country": "DE"
+  },
+  "LFBD": {
+    "city": "Bordeaux/Mérignac",
+    "name": "Bordeaux-Mérignac Airport",
+    "country": "FR"
+  },
+  "EGPF": {
+    "city": "Paisley, Renfrewshire",
+    "name": "Glasgow International Airport",
+    "country": "GB"
+  },
+  "EDDV": {
+    "city": "Hannover",
+    "name": "Hannover Airport",
+    "country": "DE"
+  },
+  "FACT": {
+    "city": "Cape Town",
+    "name": "Cape Town International Airport",
+    "country": "ZA"
+  },
+  "WMKJ": {
+    "city": "Johor Bahru",
+    "name": "Senai International Airport",
+    "country": "MY"
+  },
+  "KTYS": {
+    "city": "Knoxville",
+    "name": "McGhee Tyson Airport",
+    "country": "US"
+  },
+  "KMSP": {
+    "city": "Minneapolis",
+    "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+    "country": "US"
+  },
+  "WIDD": {
+    "city": "Batam Island",
+    "name": "Hang Nadim International Airport",
+    "country": "ID"
+  },
+  "ESSA": {
+    "city": "Stockholm",
+    "name": "Stockholm-Arlanda Airport",
+    "country": "SE"
+  },
+  "VIDN": {
+    "city": "Dehradun",
+    "name": "Dehradun Airport",
+    "country": "IN"
+  },
+  "EGHI": {
+    "city": "Southampton",
+    "name": "Southampton Airport",
+    "country": "GB"
+  },
+  "KTTN": {
+    "city": "Trenton",
+    "name": "Trenton Mercer Airport",
+    "country": "US"
+  },
+  "EKCH": {
+    "city": "Copenhagen",
+    "name": "Copenhagen Kastrup Airport",
+    "country": "DK"
+  },
+  "KSFB": {
+    "city": "Orlando",
+    "name": "Orlando Sanford International Airport",
+    "country": "US"
+  },
+  "LIBD": {
+    "city": "Bari",
+    "name": "Bari Karol Wojtyła Airport",
+    "country": "IT"
+  },
+  "UUBW": {
+    "city": "Moscow",
+    "name": "Zhukovsky International Airport",
+    "country": "RU"
+  },
+  "KSAN": {
+    "city": "San Diego",
+    "name": "San Diego International Airport",
+    "country": "US"
+  },
+  "SKBO": {
+    "city": "Bogota",
+    "name": "El Dorado International Airport",
+    "country": "CO"
+  },
+  "KBOI": {
+    "city": "Boise",
+    "name": "Boise Air Terminal/Gowen Field",
+    "country": "US"
+  },
+  "KPIE": {
+    "city": "St Petersburg-Clearwater",
+    "name": "St Petersburg Clearwater International Airport",
+    "country": "US"
+  },
+  "OMRK": {
+    "city": "Ras Al Khaimah",
+    "name": "Ras Al Khaimah International Airport",
+    "country": "AE"
+  },
+  "KSYR": {
+    "city": "Syracuse",
+    "name": "Syracuse Hancock International Airport",
+    "country": "US"
+  },
+  "LIRA": {
+    "city": "Rome",
+    "name": "Ciampino–G. B. Pastine International Airport",
+    "country": "IT"
+  },
+  "KLCK": {
+    "city": "Columbus",
+    "name": "Rickenbacker International Airport",
+    "country": "US"
+  },
+  "KHPN": {
+    "city": "White Plains",
+    "name": "Westchester County Airport",
+    "country": "US"
+  },
+  "CYYZ": {
+    "city": "Toronto",
+    "name": "Lester B. Pearson International Airport",
+    "country": "CA"
+  },
+  "RCTP": {
+    "city": "Taipei",
+    "name": "Taiwan Taoyuan International Airport",
+    "country": "TW"
+  },
+  "RJBB": {
+    "city": "Osaka",
+    "name": "Kansai International Airport",
+    "country": "JP"
+  },
+  "LBWN": {
+    "city": "Varna",
+    "name": "Varna Airport",
+    "country": "BG"
+  },
+  "BIKF": {
+    "city": "Reykjavík",
+    "name": "Keflavik International Airport",
+    "country": "IS"
+  },
+  "EDLW": {
+    "city": "Dortmund",
+    "name": "Dortmund Airport",
+    "country": "DE"
+  },
+  "SBGR": {
+    "city": "São Paulo",
+    "name": "Guarulhos - Governador André Franco Montoro International Airport",
+    "country": "BR"
+  },
+  "SBBR": {
+    "city": "Brasília",
+    "name": "Presidente Juscelino Kubitschek International Airport",
+    "country": "BR"
+  },
+  "RPLL": {
+    "city": "Manila",
+    "name": "Ninoy Aquino International Airport",
+    "country": "PH"
+  },
+  "KACY": {
+    "city": "Atlantic City",
+    "name": "Atlantic City International Airport",
+    "country": "US"
+  },
+  "LFRS": {
+    "city": "Nantes",
+    "name": "Nantes Atlantique Airport",
+    "country": "FR"
+  },
+  "LHBP": {
+    "city": "Budapest",
+    "name": "Budapest Liszt Ferenc International Airport",
+    "country": "HU"
+  },
+  "EDDC": {
+    "city": "Dresden",
+    "name": "Dresden Airport",
+    "country": "DE"
+  },
+  "UUWW": {
+    "city": "Moscow",
+    "name": "Vnukovo International Airport",
+    "country": "RU"
+  },
+  "ENVA": {
+    "city": "Trondheim",
+    "name": "Trondheim Airport, Værnes",
+    "country": "NO"
+  },
+  "UMMS": {
+    "city": "Minsk",
+    "name": "Minsk National Airport",
+    "country": "BY"
+  },
+  "KOMA": {
+    "city": "Omaha",
+    "name": "Eppley Airfield",
+    "country": "US"
+  },
+  "SBSP": {
+    "city": "São Paulo",
+    "name": "Congonhas Airport",
+    "country": "BR"
+  },
+  "YMHB": {
+    "city": "Hobart",
+    "name": "Hobart International Airport",
+    "country": "AU"
+  },
+  "KMKE": {
+    "city": "Milwaukee",
+    "name": "General Mitchell International Airport",
+    "country": "US"
+  },
+  "GCXO": {
+    "city": "Tenerife",
+    "name": "Tenerife Norte-Ciudad de La Laguna Airport",
+    "country": "ES"
+  },
+  "LEMD": {
+    "city": "Madrid",
+    "name": "Adolfo Suárez Madrid–Barajas Airport",
+    "country": "ES"
+  },
+  "TXKF": {
+    "city": "Hamilton",
+    "name": "L.F. Wade International International Airport",
+    "country": "BM"
+  },
+  "KIAG": {
+    "city": "Niagara Falls",
+    "name": "Niagara Falls International Airport",
+    "country": "US"
+  },
+  "RJTT": {
+    "city": "Tokyo",
+    "name": "Tokyo Haneda International Airport",
+    "country": "JP"
+  },
+  "KMCI": {
+    "city": "Kansas City",
+    "name": "Kansas City International Airport",
+    "country": "US"
+  },
+  "CYYC": {
+    "city": "Calgary",
+    "name": "Calgary International Airport",
+    "country": "CA"
+  },
+  "YPPH": {
+    "city": "Perth",
+    "name": "Perth International Airport",
+    "country": "AU"
+  },
+  "VMMC": {
+    "city": "Freguesia de Nossa Senhora do Carmo (Taipa)",
+    "name": "Macau International Airport",
+    "country": "MO"
+  },
+  "EDDT": {
+    "city": "Berlin",
+    "name": "Berlin-Tegel Otto Lilienthal Airport",
+    "country": "DE"
+  },
+  "RJAA": {
+    "city": "Tokyo",
+    "name": "Narita International Airport",
+    "country": "JP"
+  },
+  "LIRF": {
+    "city": "Rome",
+    "name": "Rome–Fiumicino Leonardo da Vinci International Airport",
+    "country": "IT"
+  },
+  "EDDL": {
+    "city": "Düsseldorf",
+    "name": "Düsseldorf Airport",
+    "country": "DE"
+  },
+  "EDDN": {
+    "city": "Nuremberg",
+    "name": "Nuremberg Airport",
+    "country": "DE"
+  },
+  "LPMA": {
+    "city": "Funchal",
+    "name": "Madeira Airport",
+    "country": "PT"
+  },
+  "EPKK": {
+    "city": "Kraków",
+    "name": "Kraków John Paul II International Airport",
+    "country": "PL"
+  },
+  "EDDH": {
+    "city": "Hamburg",
+    "name": "Hamburg Helmut Schmidt Airport",
+    "country": "DE"
+  },
+  "LSZH": {
+    "city": "Zurich",
+    "name": "Zürich Airport",
+    "country": "CH"
+  },
+  "KLGB": {
+    "city": "Long Beach",
+    "name": "Long Beach Airport (Daugherty Field)",
+    "country": "US"
+  },
+  "KTPA": {
+    "city": "Tampa",
+    "name": "Tampa International Airport",
+    "country": "US"
+  },
+  "UUEE": {
+    "city": "Moscow",
+    "name": "Sheremetyevo International Airport",
+    "country": "RU"
+  },
+  "OPMT": {
+    "city": "Multan",
+    "name": "Multan International Airport",
+    "country": "PK"
+  },
+  "LEMG": {
+    "city": "Málaga",
+    "name": "Málaga-Costa del Sol Airport",
+    "country": "ES"
+  },
+  "EGGP": {
+    "city": "Liverpool",
+    "name": "Liverpool John Lennon Airport",
+    "country": "GB"
+  },
+  "KPNS": {
+    "city": "Pensacola",
+    "name": "Pensacola International Airport",
+    "country": "US"
+  },
+  "KSMF": {
+    "city": "Sacramento",
+    "name": "Sacramento International Airport",
+    "country": "US"
+  },
+  "KCLT": {
+    "city": "Charlotte",
+    "name": "Charlotte Douglas International Airport",
+    "country": "US"
+  },
+  "LEIB": {
+    "city": "Ibiza",
+    "name": "Ibiza Airport",
+    "country": "ES"
+  },
+  "DAAG": {
+    "city": "Algiers",
+    "name": "Houari Boumediene Airport",
+    "country": "DZ"
+  },
+  "EHEH": {
+    "city": "Eindhoven",
+    "name": "Eindhoven Airport",
+    "country": "NL"
+  },
+  "VIDP": {
+    "city": "New Delhi",
+    "name": "Indira Gandhi International Airport",
+    "country": "IN"
+  },
+  "WIHH": {
+    "city": "Jakarta",
+    "name": "Halim Perdanakusuma International Airport",
+    "country": "ID"
+  },
+  "LPFR": {
+    "city": "Faro",
+    "name": "Faro Airport",
+    "country": "PT"
+  },
+  "EHAM": {
+    "city": "Amsterdam",
+    "name": "Amsterdam Airport Schiphol",
+    "country": "NL"
+  },
+  "GMMN": {
+    "city": "Casablanca",
+    "name": "Mohammed V International Airport",
+    "country": "MA"
+  },
+  "LPPD": {
+    "city": "Ponta Delgada",
+    "name": "João Paulo II Airport",
+    "country": "PT"
+  },
+  "LIPX": {
+    "city": "Verona",
+    "name": "Verona Villafranca Airport",
+    "country": "IT"
+  },
+  "LTFJ": {
+    "city": "Pendik, Istanbul",
+    "name": "Istanbul Sabiha Gökçen International Airport",
+    "country": "TR"
+  },
+  "LRSB": {
+    "city": "Sibiu",
+    "name": "Sibiu International Airport",
+    "country": "RO"
+  },
+  "KPDX": {
+    "city": "Portland",
+    "name": "Portland International Airport",
+    "country": "US"
+  },
+  "KRDU": {
+    "city": "Raleigh/Durham",
+    "name": "Raleigh Durham International Airport",
+    "country": "US"
+  },
+  "EDDM": {
+    "city": "Munich",
+    "name": "Flughafen München-Riem",
+    "country": "DE"
+  },
+  "EKYT": {
+    "city": "Aalborg",
+    "name": "Aalborg Airport",
+    "country": "DK"
+  },
+  "KONT": {
+    "city": "Ontario",
+    "name": "Ontario International Airport",
+    "country": "US"
+  },
+  "ELLX": {
+    "city": "Luxembourg",
+    "name": "Luxembourg-Findel International Airport",
+    "country": "LU"
+  },
+  "KIND": {
+    "city": "Indianapolis",
+    "name": "Indianapolis International Airport",
+    "country": "US"
+  },
+  "KDTW": {
+    "city": "Detroit",
+    "name": "Detroit Metropolitan Wayne County Airport",
+    "country": "US"
+  },
+  "EDDG": {
+    "city": "Münster",
+    "name": "Münster Osnabrück Airport",
+    "country": "DE"
+  },
+  "TBPB": {
+    "city": "Bridgetown",
+    "name": "Grantley Adams International Airport",
+    "country": "BB"
+  },
+  "KLBE": {
+    "city": "Latrobe",
+    "name": "Arnold Palmer Regional Airport",
+    "country": "US"
+  },
+  "EDLP": {
+    "city": "Paderborn",
+    "name": "Paderborn Lippstadt Airport",
+    "country": "DE"
+  },
+  "LFRB": {
+    "city": "Brest/Guipavas",
+    "name": "Brest Bretagne Airport",
+    "country": "FR"
+  },
+  "YSSY": {
+    "city": "Sydney",
+    "name": "Sydney Kingsford Smith International Airport",
+    "country": "AU"
+  },
+  "LEAL": {
+    "city": "Alicante",
+    "name": "Alicante-Elche Miguel Hernández Airport",
+    "country": "ES"
+  },
+  "UNEE": {
+    "city": "Kemerovo",
+    "name": "Kemerovo Airport",
+    "country": "RU"
+  },
+  "EDDB": {
+    "city": "Berlin",
+    "name": "Berlin Brandenburg Airport",
+    "country": "DE"
+  },
+  "EGMC": {
+    "city": "London",
+    "name": "Southend Airport",
+    "country": "GB"
+  },
+  "KSNA": {
+    "city": "Santa Ana",
+    "name": "John Wayne Airport-Orange County Airport",
+    "country": "US"
+  },
+  "KPVU": {
+    "city": "Provo",
+    "name": "Provo-Utah Lake International Airport",
+    "country": "US"
+  },
+  "KMIA": {
+    "city": "Miami",
+    "name": "Miami International Airport",
+    "country": "US"
+  },
+  "UWWW": {
+    "city": "Samara",
+    "name": "Kurumoch International Airport",
+    "country": "RU"
+  },
+  "ULMM": {
+    "city": "Murmansk",
+    "name": "Murmansk Airport",
+    "country": "RU"
+  },
+  "EFHK": {
+    "city": "Helsinki",
+    "name": "Helsinki Vantaa Airport",
+    "country": "FI"
+  },
+  "WICC": {
+    "city": "Bandung-Java Island",
+    "name": "Husein Sastranegara International Airport",
+    "country": "ID"
+  },
+  "KGPI": {
+    "city": "Kalispell",
+    "name": "Glacier Park International Airport",
+    "country": "US"
+  },
+  "LROP": {
+    "city": "Bucharest",
+    "name": "Henri Coandă International Airport",
+    "country": "RO"
+  },
+  "NZNV": {
+    "city": "Invercargill",
+    "name": "Invercargill Airport",
+    "country": "NZ"
+  },
+  "KISP": {
+    "city": "Islip",
+    "name": "Long Island Mac Arthur Airport",
+    "country": "US"
+  },
+  "LGAV": {
+    "city": "Athens",
+    "name": "Athens Eleftherios Venizelos International Airport",
+    "country": "GR"
+  },
+  "EGPH": {
+    "city": "Edinburgh",
+    "name": "Edinburgh Airport",
+    "country": "GB"
+  },
+  "KIAD": {
+    "city": "Washington",
+    "name": "Washington Dulles International Airport",
+    "country": "US"
+  },
+  "EBBR": {
+    "city": "Brussels",
+    "name": "Brussels Airport",
+    "country": "BE"
+  },
+  "KPSP": {
+    "city": "Palm Springs",
+    "name": "Palm Springs International Airport",
+    "country": "US"
+  },
+  "YBNA": {
+    "city": "Ballina",
+    "name": "Ballina Byron Gateway Airport",
+    "country": "AU"
+  },
+  "KTUS": {
+    "city": "Tucson",
+    "name": "Tucson International Airport / Morris Air National Guard Base",
+    "country": "US"
+  },
+  "SPJC": {
+    "city": "Lima",
+    "name": "Jorge Chávez International Airport",
+    "country": "PE"
+  },
+  "KMDT": {
+    "city": "Harrisburg",
+    "name": "Harrisburg International Airport",
+    "country": "US"
+  },
+  "KCOS": {
+    "city": "Colorado Springs",
+    "name": "City of Colorado Springs Municipal Airport",
+    "country": "US"
+  },
+  "FAOR": {
+    "city": "Johannesburg",
+    "name": "OR Tambo International Airport",
+    "country": "ZA"
+  },
+  "LIRP": {
+    "city": "Pisa",
+    "name": "Pisa International Airport",
+    "country": "IT"
+  },
+  "KABE": {
+    "city": "Allentown",
+    "name": "Lehigh Valley International Airport",
+    "country": "US"
+  },
+  "LKPR": {
+    "city": "Prague",
+    "name": "Václav Havel Airport Prague",
+    "country": "CZ"
+  },
+  "LICJ": {
+    "city": "Palermo",
+    "name": "Falcone–Borsellino Airport",
+    "country": "IT"
+  },
+  "ESKN": {
+    "city": "Stockholm",
+    "name": "Stockholm Skavsta Airport",
+    "country": "SE"
+  },
+  "KABQ": {
+    "city": "Albuquerque",
+    "name": "Albuquerque International Sunport",
+    "country": "US"
+  },
+  "EGNS": {
+    "city": "Castletown",
+    "name": "Isle of Man Airport",
+    "country": "IM"
+  },
+  "KROC": {
+    "city": "Rochester",
+    "name": "Greater Rochester International Airport",
+    "country": "US"
+  },
+  "LYBE": {
+    "city": "Belgrade",
+    "name": "Belgrade Nikola Tesla Airport",
+    "country": "RS"
+  },
+  "SBKP": {
+    "city": "Campinas",
+    "name": "Viracopos International Airport",
+    "country": "BR"
+  },
+  "LIPQ": {
+    "city": "Trieste",
+    "name": "Trieste–Friuli Venezia Giulia Airport",
+    "country": "IT"
+  },
+  "EPSY": {
+    "city": "Olsztyn",
+    "name": "Olsztyn-Mazury Airport",
+    "country": "PL"
+  },
+  "KATL": {
+    "city": "Atlanta",
+    "name": "Hartsfield Jackson Atlanta International Airport",
+    "country": "US"
+  },
+  "OBBI": {
+    "city": "Manama",
+    "name": "Bahrain International Airport",
+    "country": "BH"
+  },
+  "CYOW": {
+    "city": "Ottawa",
+    "name": "Ottawa Macdonald-Cartier International Airport",
+    "country": "CA"
+  },
+  "LGIR": {
+    "city": "Heraklion",
+    "name": "Heraklion International Nikos Kazantzakis Airport",
+    "country": "GR"
+  },
+  "YWLM": {
+    "city": "Williamtown",
+    "name": "Newcastle Airport",
+    "country": "AU"
+  },
+  "NZAA": {
+    "city": "Auckland",
+    "name": "Auckland International Airport",
+    "country": "NZ"
+  },
+  "ENHD": {
+    "city": "Karmøy",
+    "name": "Haugesund Airport, Karmøy",
+    "country": "NO"
+  },
+  "LEZG": {
+    "city": "Zaragoza",
+    "name": "Zaragoza Airport",
+    "country": "ES"
+  },
+  "KPIA": {
+    "city": "Peoria",
+    "name": "General Wayne A. Downing Peoria International Airport",
+    "country": "US"
+  },
+  "LLBG": {
+    "city": "Tel Aviv",
+    "name": "Ben Gurion International Airport",
+    "country": "IL"
+  },
+  "YPAD": {
+    "city": "Adelaide",
+    "name": "Adelaide International Airport",
+    "country": "AU"
+  },
+  "CYXE": {
+    "city": "Saskatoon",
+    "name": "Saskatoon John G. Diefenbaker International Airport",
+    "country": "CA"
+  },
+  "EGNT": {
+    "city": "Newcastle",
+    "name": "Newcastle Airport",
+    "country": "GB"
+  },
+  "KEWR": {
+    "city": "New York",
+    "name": "Newark Liberty International Airport",
+    "country": "US"
+  },
+  "LIMF": {
+    "city": "Torino",
+    "name": "Turin Airport",
+    "country": "IT"
+  },
+  "SPRU": {
+    "city": "Trujillo",
+    "name": "Capitan FAP Carlos Martinez De Pinillos International Airport",
+    "country": "PE"
+  },
+  "SPST": {
+    "city": "Tarapoto",
+    "name": "Cadete FAP Guillermo Del Castillo Paredes Airport",
+    "country": "PE"
+  },
+  "UKBB": {
+    "city": "Kiev",
+    "name": "Boryspil International Airport",
+    "country": "UA"
+  },
+  "KIWA": {
+    "city": "Mesa",
+    "name": "Phoenix–Mesa Gateway Airport",
+    "country": "US"
+  },
+  "MMUN": {
+    "city": "Cancún",
+    "name": "Cancún International Airport",
+    "country": "MX"
+  },
+  "LFLS": {
+    "city": "Saint-Étienne-de-Saint-Geoirs",
+    "name": "Grenoble-Isère Airport",
+    "country": "FR"
+  },
+  "KSRQ": {
+    "city": "Sarasota/Bradenton",
+    "name": "Sarasota Bradenton International Airport",
+    "country": "US"
+  },
+  "KMDW": {
+    "city": "Chicago",
+    "name": "Chicago Midway International Airport",
+    "country": "US"
+  },
+  "KSAT": {
+    "city": "San Antonio",
+    "name": "San Antonio International Airport",
+    "country": "US"
+  },
+  "LBBG": {
+    "city": "Burgas",
+    "name": "Burgas Airport",
+    "country": "BG"
+  },
+  "EGSS": {
+    "city": "London",
+    "name": "London Stansted Airport",
+    "country": "GB"
+  },
+  "LTAC": {
+    "city": "Ankara",
+    "name": "Esenboğa International Airport",
+    "country": "TR"
+  },
+  "LSGG": {
+    "city": "Geneva",
+    "name": "Geneva Cointrin International Airport",
+    "country": "CH"
+  },
+  "GOBD": {
+    "city": "Dakar",
+    "name": "Blaise Diagne International Airport",
+    "country": "SN"
+  },
+  "VAPO": {
+    "city": "Pune",
+    "name": "Pune Airport / Lohagaon Air Force Station",
+    "country": "IN"
+  },
+  "EDDF": {
+    "city": "Frankfurt am Main",
+    "name": "Frankfurt am Main Airport",
+    "country": "DE"
+  },
+  "ESTA": {
+    "city": "Ängelholm",
+    "name": "Ängelholm-Helsingborg Airport",
+    "country": "SE"
+  },
+  "KORD": {
+    "city": "Chicago",
+    "name": "Chicago O'Hare International Airport",
+    "country": "US"
+  },
+  "EGCC": {
+    "city": "Manchester",
+    "name": "Manchester Airport",
+    "country": "GB"
+  },
+  "LIPE": {
+    "city": "Bologna",
+    "name": "Bologna Guglielmo Marconi Airport",
+    "country": "IT"
+  },
+  "KBWI": {
+    "city": "Baltimore",
+    "name": "Baltimore/Washington International Thurgood Marshall Airport",
+    "country": "US"
+  },
+  "KPVD": {
+    "city": "Providence",
+    "name": "Theodore Francis Green State Airport",
+    "country": "US"
+  },
+  "VABB": {
+    "city": "Mumbai",
+    "name": "Chhatrapati Shivaji International Airport",
+    "country": "IN"
+  },
+  "KSTL": {
+    "city": "St Louis",
+    "name": "St Louis Lambert International Airport",
+    "country": "US"
+  },
+  "URWA": {
+    "city": "Astrakhan",
+    "name": "Astrakhan Airport",
+    "country": "RU"
+  },
+  "KSEA": {
+    "city": "Seattle",
+    "name": "Seattle Tacoma International Airport",
+    "country": "US"
+  },
+  "YBBN": {
+    "city": "Brisbane",
+    "name": "Brisbane International Airport",
+    "country": "AU"
+  },
+  "KFAT": {
+    "city": "Fresno",
+    "name": "Fresno Yosemite International Airport",
+    "country": "US"
+  },
+  "EDNY": {
+    "city": "Friedrichshafen",
+    "name": "Friedrichshafen Airport",
+    "country": "DE"
+  },
+  "KOAK": {
+    "city": "Oakland",
+    "name": "Metropolitan Oakland International Airport",
+    "country": "US"
+  },
+  "CYVR": {
+    "city": "Vancouver",
+    "name": "Vancouver International Airport",
+    "country": "CA"
+  },
+  "EBCI": {
+    "city": "Brussels",
+    "name": "Brussels South Charleroi Airport",
+    "country": "BE"
+  },
+  "OMDB": {
+    "city": "Dubai",
+    "name": "Dubai International Airport",
+    "country": "AE"
+  },
+  "KBLV": {
+    "city": "Belleville",
+    "name": "Scott AFB/Midamerica Airport",
+    "country": "US"
+  },
+  "EGJJ": {
+    "city": "Saint Helier",
+    "name": "Jersey Airport",
+    "country": "JE"
+  },
+  "KBFI": {
+    "city": "Seattle",
+    "name": "Boeing Field King County International Airport",
+    "country": "US"
+  },
+  "EGAC": {
+    "city": "Belfast",
+    "name": "George Best Belfast City Airport",
+    "country": "GB"
+  },
+  "EGBB": {
+    "city": "Birmingham",
+    "name": "Birmingham International Airport",
+    "country": "GB"
+  },
+  "UWUU": {
+    "city": "Ufa",
+    "name": "Ufa International Airport",
+    "country": "RU"
+  },
+  "LPAZ": {
+    "city": "Vila do Porto",
+    "name": "Santa Maria Airport",
+    "country": "PT"
+  },
+  "KRFD": {
+    "city": "Chicago/Rockford",
+    "name": "Chicago Rockford International Airport",
+    "country": "US"
+  },
+  "CYUL": {
+    "city": "Montréal",
+    "name": "Montreal / Pierre Elliott Trudeau International Airport",
+    "country": "CA"
+  },
+  "EPPO": {
+    "city": "Poznań",
+    "name": "Poznań-Ławica Airport",
+    "country": "PL"
+  },
+  "EGAA": {
+    "city": "Belfast",
+    "name": "Belfast International Airport",
+    "country": "GB"
+  },
+  "NZCH": {
+    "city": "Christchurch",
+    "name": "Christchurch International Airport",
+    "country": "NZ"
+  },
+  "KBOS": {
+    "city": "Boston",
+    "name": "Logan International Airport",
+    "country": "US"
+  },
+  "EGPD": {
+    "city": "Aberdeen",
+    "name": "Aberdeen Dyce Airport",
+    "country": "GB"
+  },
+  "UAAA": {
+    "city": "Almaty",
+    "name": "Almaty Airport",
+    "country": "KZ"
+  },
+  "KAUS": {
+    "city": "Austin",
+    "name": "Austin Bergstrom International Airport",
+    "country": "US"
+  },
+  "SBVT": {
+    "city": "Vitória",
+    "name": "Eurico de Aguiar Salles Airport",
+    "country": "BR"
+  },
+  "VOTV": {
+    "city": "Thiruvananthapuram",
+    "name": "Trivandrum International Airport",
+    "country": "IN"
+  },
+  "SAEZ": {
+    "city": "Buenos Aires (Ezeiza)",
+    "name": "Ministro Pistarini International Airport",
+    "country": "AR"
+  },
+  "OMDW": {
+    "city": "Jebel Ali",
+    "name": "Al Maktoum International Airport",
+    "country": "AE"
+  },
+  "KFWA": {
+    "city": "Fort Wayne",
+    "name": "Fort Wayne International Airport",
+    "country": "US"
+  },
+  "RPLC": {
+    "city": "Mabalacat",
+    "name": "Diosdado Macapagal International Airport",
+    "country": "PH"
+  },
+  "ESMS": {
+    "city": "Malmö",
+    "name": "Malmö Sturup Airport",
+    "country": "SE"
+  },
+  "OEDF": {
+    "city": "Ad Dammam",
+    "name": "King Fahd International Airport",
+    "country": "SA"
+  },
+  "RKSI": {
+    "city": "Seoul",
+    "name": "Incheon International Airport",
+    "country": "KR"
+  },
+  "MDPC": {
+    "city": "Punta Cana",
+    "name": "Punta Cana International Airport",
+    "country": "DO"
+  },
+  "EGHH": {
+    "city": "Bournemouth",
+    "name": "Bournemouth Airport",
+    "country": "GB"
+  },
+  "LIMC": {
+    "city": "Milan",
+    "name": "Malpensa International Airport",
+    "country": "IT"
+  },
+  "LEZL": {
+    "city": "Sevilla",
+    "name": "Sevilla Airport",
+    "country": "ES"
+  },
+  "KLGA": {
+    "city": "New York",
+    "name": "La Guardia Airport",
+    "country": "US"
+  },
+  "EDFH": {
+    "city": "Frankfurt am Main",
+    "name": "Frankfurt-Hahn Airport",
+    "country": "DE"
+  },
+  "EDSB": {
+    "city": "Baden-Baden",
+    "name": "Karlsruhe Baden-Baden Airport",
+    "country": "DE"
+  },
+  "KGNV": {
+    "city": "Gainesville",
+    "name": "Gainesville Regional Airport",
+    "country": "US"
+  },
+  "EFTU": {
+    "city": "Turku",
+    "name": "Turku Airport",
+    "country": "FI"
+  },
+  "ESGG": {
+    "city": "Gothenburg",
+    "name": "Gothenburg-Landvetter Airport",
+    "country": "SE"
+  },
+  "EFOU": {
+    "city": "Oulu / Oulunsalo",
+    "name": "Oulu Airport",
+    "country": "FI"
+  },
+  "YBCS": {
+    "city": "Cairns",
+    "name": "Cairns International Airport",
+    "country": "AU"
+  },
+  "EGKK": {
+    "city": "London",
+    "name": "London Gatwick Airport",
+    "country": "GB"
+  },
+  "MGGT": {
+    "city": "Guatemala City",
+    "name": "La Aurora Airport",
+    "country": "GT"
+  },
+  "WSSS": {
+    "city": "Singapore",
+    "name": "Singapore Changi Airport",
+    "country": "SG"
+  },
+  "KMCO": {
+    "city": "Orlando",
+    "name": "Orlando International Airport",
+    "country": "US"
+  },
+  "LEVC": {
+    "city": "Valencia",
+    "name": "Valencia Airport",
+    "country": "ES"
+  },
+  "VEGK": {
+    "city": "Gorakhpur",
+    "name": "Gorakhpur Airport",
+    "country": "IN"
+  },
+  "VCBI": {
+    "city": "Colombo",
+    "name": "Bandaranaike International Colombo Airport",
+    "country": "LK"
+  },
+  "LEJR": {
+    "city": "Jerez de la Frontera",
+    "name": "Jerez Airport",
+    "country": "ES"
+  },
+  "EIKN": {
+    "city": "Charlestown",
+    "name": "Ireland West Knock Airport",
+    "country": "IE"
+  },
+  "LDZA": {
+    "city": "Zagreb",
+    "name": "Zagreb Airport",
+    "country": "HR"
+  },
+  "EPGD": {
+    "city": "Gdańsk",
+    "name": "Gdańsk Lech Wałęsa Airport",
+    "country": "PL"
+  },
+  "LFLL": {
+    "city": "Lyon",
+    "name": "Lyon Saint-Exupéry Airport",
+    "country": "FR"
+  },
+  "GBYD": {
+    "city": "Banjul",
+    "name": "Banjul International Airport",
+    "country": "GM"
+  },
+  "OERK": {
+    "city": "Riyadh",
+    "name": "King Khaled International Airport",
+    "country": "SA"
+  },
+  "LFPO": {
+    "city": "Paris",
+    "name": "Paris-Orly Airport",
+    "country": "FR"
+  },
+  "KDCA": {
+    "city": "Washington",
+    "name": "Ronald Reagan Washington National Airport",
+    "country": "US"
+  },
+  "KPAE": {
+    "city": "Everett",
+    "name": "Snohomish County (Paine Field) Airport",
+    "country": "US"
+  },
+  "SAAR": {
+    "city": "Rosario",
+    "name": "Rosario Islas Malvinas International Airport",
+    "country": "AR"
+  },
+  "KBUF": {
+    "city": "Buffalo",
+    "name": "Buffalo Niagara International Airport",
+    "country": "US"
+  },
+  "ZGSZ": {
+    "city": "Shenzhen (Bao'an)",
+    "name": "Shenzhen Bao'an International Airport",
+    "country": "CN"
+  },
+  "UUDD": {
+    "city": "Moscow",
+    "name": "Domodedovo International Airport",
+    "country": "RU"
+  },
+  "KCLE": {
+    "city": "Cleveland",
+    "name": "Cleveland Hopkins International Airport",
+    "country": "US"
+  },
+  "KSTC": {
+    "city": "Saint Cloud",
+    "name": "Saint Cloud Regional Airport",
+    "country": "US"
+  },
+  "LIBR": {
+    "city": "Brindisi",
+    "name": "Brindisi Airport",
+    "country": "IT"
+  },
+  "LFML": {
+    "city": "Marseille",
+    "name": "Marseille Provence Airport",
+    "country": "FR"
+  },
+  "WBSB": {
+    "city": "Bandar Seri Begawan",
+    "name": "Brunei International Airport",
+    "country": "BN"
+  },
+  "VOMM": {
+    "city": "Chennai",
+    "name": "Chennai International Airport",
+    "country": "IN"
+  },
+  "EVRA": {
+    "city": "Riga",
+    "name": "Riga International Airport",
+    "country": "LV"
+  },
+  "OLBA": {
+    "city": "Beirut",
+    "name": "Beirut Rafic Hariri International Airport",
+    "country": "LB"
+  },
+  "LGSR": {
+    "city": "Santorini Island",
+    "name": "Santorini Airport",
+    "country": "GR"
+  },
+  "EGFF": {
+    "city": "Cardiff",
+    "name": "Cardiff International Airport",
+    "country": "GB"
+  },
+  "KPGD": {
+    "city": "Punta Gorda",
+    "name": "Charlotte County Airport",
+    "country": "US"
+  },
+  "LFPG": {
+    "city": "Paris",
+    "name": "Charles de Gaulle International Airport",
+    "country": "FR"
+  },
+  "KJFK": {
+    "city": "New York",
+    "name": "John F Kennedy International Airport",
+    "country": "US"
+  },
+  "LFQQ": {
+    "city": "Lille/Lesquin",
+    "name": "Lille-Lesquin Airport",
+    "country": "FR"
+  }
+}

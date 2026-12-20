@@ -1,0 +1,13 @@
+*
+!package*.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!public/
+!public/**
+!src/
+!src/**
+!data/
+!data/*.json
+!data/routes-2019-12.csv
+!nginx.conf

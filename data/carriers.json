@@ -1,0 +1,542 @@
+{
+  "AAL": {
+    "name": "American Airlines",
+    "icon": true
+  },
+  "AAR": {
+    "name": "Asiana Airlines",
+    "icon": true
+  },
+  "AAV": {
+    "name": "AAV",
+    "icon": false
+  },
+  "AAY": {
+    "name": "Allegiant Air",
+    "icon": true
+  },
+  "ABL": {
+    "name": "Air Busan",
+    "icon": false
+  },
+  "ABQ": {
+    "name": "Airblue",
+    "icon": false
+  },
+  "ABY": {
+    "name": "Air Arabia",
+    "icon": true
+  },
+  "ACA": {
+    "name": "Air Canada",
+    "icon": true
+  },
+  "ACI": {
+    "name": "Aircalin",
+    "icon": false
+  },
+  "AEE": {
+    "name": "Aegean Airlines",
+    "icon": true
+  },
+  "AFL": {
+    "name": "Aeroflot",
+    "icon": false
+  },
+  "AFR": {
+    "name": "Air France",
+    "icon": true
+  },
+  "AIC": {
+    "name": "Air India",
+    "icon": true
+  },
+  "AIJ": {
+    "name": "Interjet",
+    "icon": false
+  },
+  "AIQ": {
+    "name": "Thai AirAsia",
+    "icon": false
+  },
+  "ALK": {
+    "name": "SriLankan Airlines",
+    "icon": true
+  },
+  "AMC": {
+    "name": "Air Malta",
+    "icon": true
+  },
+  "AMU": {
+    "name": "Air Macau",
+    "icon": true
+  },
+  "ANZ": {
+    "name": "Air New Zealand",
+    "icon": true
+  },
+  "APG": {
+    "name": "Philippines AirAsia",
+    "icon": false
+  },
+  "APJ": {
+    "name": "Peach Aviation",
+    "icon": false
+  },
+  "ARE": {
+    "name": "LATAM Airlines Colombia",
+    "icon": true
+  },
+  "ASA": {
+    "name": "Alaska Airlines",
+    "icon": false
+  },
+  "ASL": {
+    "name": "Air Serbia",
+    "icon": true
+  },
+  "AUA": {
+    "name": "Austrian Airlines",
+    "icon": true
+  },
+  "AVA": {
+    "name": "Avianca",
+    "icon": true
+  },
+  "AWC": {
+    "name": "Titan Airways",
+    "icon": false
+  },
+  "AWQ": {
+    "name": "Indonesia AirAsia",
+    "icon": false
+  },
+  "AXM": {
+    "name": "AirAsia",
+    "icon": false
+  },
+  "AZA": {
+    "name": "Alitalia",
+    "icon": false
+  },
+  "BAW": {
+    "name": "British Airways",
+    "icon": true
+  },
+  "BEL": {
+    "name": "Brussels Airlines",
+    "icon": true
+  },
+  "BKP": {
+    "name": "Bangkok Airways",
+    "icon": true
+  },
+  "BTK": {
+    "name": "Batik Air",
+    "icon": false
+  },
+  "CAL": {
+    "name": "China Airlines",
+    "icon": true
+  },
+  "CAW": {
+    "name": "Comair",
+    "icon": false
+  },
+  "CEB": {
+    "name": "Cebu Pacific",
+    "icon": true
+  },
+  "CFG": {
+    "name": "Condor",
+    "icon": true
+  },
+  "CHB": {
+    "name": "West Air",
+    "icon": false
+  },
+  "CPA": {
+    "name": "Cathay Pacific",
+    "icon": true
+  },
+  "CQH": {
+    "name": "Spring Airlines",
+    "icon": false
+  },
+  "CQN": {
+    "name": "Chongqing Airlines",
+    "icon": false
+  },
+  "CRK": {
+    "name": "Hong Kong Airlines",
+    "icon": false
+  },
+  "CSC": {
+    "name": "Sichuan Airlines",
+    "icon": true
+  },
+  "CSN": {
+    "name": "China Southern Airlines",
+    "icon": true
+  },
+  "CSZ": {
+    "name": "Shenzhen Airlines",
+    "icon": true
+  },
+  "CTN": {
+    "name": "Croatia Airlines",
+    "icon": false
+  },
+  "DAL": {
+    "name": "Delta Air Lines",
+    "icon": true
+  },
+  "DLH": {
+    "name": "Lufthansa",
+    "icon": true
+  },
+  "EDW": {
+    "name": "Edelweiss Air",
+    "icon": false
+  },
+  "EIN": {
+    "name": "Aer Lingus",
+    "icon": true
+  },
+  "EJU": {
+    "name": "easyJet Europe",
+    "icon": true
+  },
+  "ETD": {
+    "name": "Etihad Airways",
+    "icon": false
+  },
+  "ETH": {
+    "name": "Ethiopian Airlines",
+    "icon": true
+  },
+  "EWG": {
+    "name": "Eurowings",
+    "icon": true
+  },
+  "EZS": {
+    "name": "easyJet Switzerland",
+    "icon": true
+  },
+  "EZY": {
+    "name": "easyJet",
+    "icon": true
+  },
+  "FBU": {
+    "name": "French bee",
+    "icon": false
+  },
+  "FFT": {
+    "name": "Frontier Airlines",
+    "icon": true
+  },
+  "FHM": {
+    "name": "Freebird Airlines Europe",
+    "icon": false
+  },
+  "FIN": {
+    "name": "Finnair",
+    "icon": true
+  },
+  "FWI": {
+    "name": "Air Caraïbes",
+    "icon": false
+  },
+  "GFA": {
+    "name": "Gulf Air",
+    "icon": true
+  },
+  "GLG": {
+    "name": "Avianca Ecuador",
+    "icon": true
+  },
+  "GOW": {
+    "name": "GoAir",
+    "icon": false
+  },
+  "HDA": {
+    "name": "Cathay Dragon",
+    "icon": false
+  },
+  "HKE": {
+    "name": "HK Express",
+    "icon": true
+  },
+  "HVN": {
+    "name": "Vietnam Airlines",
+    "icon": true
+  },
+  "IAD": {
+    "name": "AirAsia India",
+    "icon": false
+  },
+  "IBE": {
+    "name": "Iberia",
+    "icon": true
+  },
+  "IBK": {
+    "name": "Norwegian Air International",
+    "icon": false
+  },
+  "IBS": {
+    "name": "Iberia Express",
+    "icon": false
+  },
+  "IGO": {
+    "name": "IndiGo",
+    "icon": true
+  },
+  "ISR": {
+    "name": "Israir",
+    "icon": false
+  },
+  "ISS": {
+    "name": "Air Italy",
+    "icon": false
+  },
+  "JBU": {
+    "name": "JetBlue Airways",
+    "icon": false
+  },
+  "JCC": {
+    "name": "JCC",
+    "icon": false
+  },
+  "JJP": {
+    "name": "Jetstar Japan",
+    "icon": true
+  },
+  "JSA": {
+    "name": "Jetstar Asia",
+    "icon": false
+  },
+  "JST": {
+    "name": "Jetstar",
+    "icon": true
+  },
+  "JZR": {
+    "name": "Jazeera Airways",
+    "icon": false
+  },
+  "KAC": {
+    "name": "Kuwait Airways",
+    "icon": true
+  },
+  "KNE": {
+    "name": "flynas",
+    "icon": true
+  },
+  "KZR": {
+    "name": "Air Astana",
+    "icon": true
+  },
+  "LAN": {
+    "name": "LATAM Airlines Chile",
+    "icon": true
+  },
+  "LDM": {
+    "name": "Laudamotion",
+    "icon": false
+  },
+  "LLM": {
+    "name": "Yamal Airlines",
+    "icon": false
+  },
+  "LPE": {
+    "name": "LATAM Airlines Perú",
+    "icon": true
+  },
+  "LRC": {
+    "name": "Avianca Costa Rica",
+    "icon": true
+  },
+  "MAC": {
+    "name": "Air Arabia Maroc",
+    "icon": true
+  },
+  "MAU": {
+    "name": "Air Mauritius",
+    "icon": true
+  },
+  "MEA": {
+    "name": "Middle East Airlines",
+    "icon": true
+  },
+  "NAX": {
+    "name": "Norwegian Air Shuttle",
+    "icon": false
+  },
+  "NKS": {
+    "name": "Spirit Airlines",
+    "icon": false
+  },
+  "OAL": {
+    "name": "Olympic Air",
+    "icon": true
+  },
+  "PAL": {
+    "name": "Philippine Airlines",
+    "icon": true
+  },
+  "PGT": {
+    "name": "Pegasus Airlines",
+    "icon": true
+  },
+  "PIA": {
+    "name": "Pakistan International Airlines",
+    "icon": true
+  },
+  "QTR": {
+    "name": "Qatar Airways",
+    "icon": true
+  },
+  "RBA": {
+    "name": "Royal Brunei Airlines",
+    "icon": false
+  },
+  "RJA": {
+    "name": "Royal Jordanian",
+    "icon": false
+  },
+  "RNA": {
+    "name": "Nepal Airlines",
+    "icon": false
+  },
+  "RPC": {
+    "name": "RPC",
+    "icon": false
+  },
+  "RWZ": {
+    "name": "Red Wings",
+    "icon": false
+  },
+  "RZO": {
+    "name": "Azores Airlines",
+    "icon": false
+  },
+  "SAA": {
+    "name": "South African Airways",
+    "icon": false
+  },
+  "SAS": {
+    "name": "Scandinavian Airlines",
+    "icon": false
+  },
+  "SBI": {
+    "name": "S7 Airlines",
+    "icon": true
+  },
+  "SDM": {
+    "name": "Rossiya Airlines",
+    "icon": false
+  },
+  "SFJ": {
+    "name": "StarFlyer",
+    "icon": false
+  },
+  "SGQ": {
+    "name": "SaudiGulf Airlines",
+    "icon": false
+  },
+  "SHT": {
+    "name": "British Airways Shuttle",
+    "icon": true
+  },
+  "SIA": {
+    "name": "Singapore Airlines",
+    "icon": true
+  },
+  "SLK": {
+    "name": "SilkAir",
+    "icon": false
+  },
+  "SVA": {
+    "name": "Saudia",
+    "icon": true
+  },
+  "SVR": {
+    "name": "Ural Airlines",
+    "icon": false
+  },
+  "SWR": {
+    "name": "Swiss International Air Lines",
+    "icon": true
+  },
+  "TAI": {
+    "name": "Avianca El Salvador",
+    "icon": true
+  },
+  "TAM": {
+    "name": "LATAM Airlines Brasil",
+    "icon": true
+  },
+  "TAP": {
+    "name": "TAP Air Portugal",
+    "icon": true
+  },
+  "TAR": {
+    "name": "Tunisair",
+    "icon": true
+  },
+  "TGG": {
+    "name": "Tigerair Australia",
+    "icon": false
+  },
+  "TGW": {
+    "name": "Scoot",
+    "icon": false
+  },
+  "THA": {
+    "name": "Thai Airways International",
+    "icon": true
+  },
+  "THD": {
+    "name": "Thai Smile",
+    "icon": false
+  },
+  "THY": {
+    "name": "Turkish Airlines",
+    "icon": true
+  },
+  "TPU": {
+    "name": "Avianca Peru",
+    "icon": false
+  },
+  "TTW": {
+    "name": "Tigerair Taiwan",
+    "icon": false
+  },
+  "UAL": {
+    "name": "United Airlines",
+    "icon": true
+  },
+  "VLG": {
+    "name": "Vueling",
+    "icon": false
+  },
+  "VOI": {
+    "name": "Volaris",
+    "icon": true
+  },
+  "VOZ": {
+    "name": "Virgin Australia",
+    "icon": true
+  },
+  "VPE": {
+    "name": "Viva Air Perú",
+    "icon": false
+  },
+  "VTI": {
+    "name": "Vistara",
+    "icon": false
+  },
+  "WZZ": {
+    "name": "Wizz Air",
+    "icon": false
+  }
+}

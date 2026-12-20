@@ -1,0 +1,108 @@
+import { test, expect } from '@playwright/test'
+test('browse, filter, swap and reset', async ({ page }) => {
+  const errors: string[] = []
+  page.on('pageerror', (err) => errors.push(err.message))
+  await page.goto('/')
+  await expect(page.locator('h1')).toHaveText('4,630 routes')
+  await expect(page.locator('.leaflet-tile').first()).toBeVisible()
+  await page.getByRole('button', { name: 'Aircraft All aircraft' }).click()
+  await page.getByRole('option', { name: /Airbus A350-1000/ }).click()
+  await expect(page.locator('h1')).toHaveText('31 routes')
+  await page.getByRole('button', { name: 'Airline All airlines' }).click()
+  await page.getByPlaceholder('Search airline').fill('BAW')
+  await page.getByRole('option', { name: 'British Airways BAW' }).click()
+  await expect(page.locator('h1')).toHaveText('8 routes')
+  await page.getByRole('button', { name: 'Departure Any airport' }).click()
+  await page.getByPlaceholder('Search departure').fill('LHR')
+  await page.getByPlaceholder('Search departure').press('Enter')
+  await expect(page.locator('h1')).toHaveText('4 routes')
+  await page.getByRole('button', { name: 'Swap airports' }).click()
+  await expect(page.locator('.selected .journey b').last()).toHaveText('EGLL')
+  await page.getByRole('button', { name: 'Duration Any duration' }).click()
+  await page.getByRole('option', { name: 'Under 1 hour' }).click()
+  await expect(page.locator('h1')).toHaveText('0 routes')
+  await page.getByRole('button', { name: 'Clear filters' }).click()
+  await expect(page.locator('h1')).toHaveText('4,630 routes')
+  expect(errors).toEqual([])
+})
+test('saved flights persist, random selection opens details', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Save BAW700W', exact: true }).click()
+  await page.reload()
+  await page.getByRole('button', { name: /Saved/ }).click()
+  await expect(page.locator('article')).toHaveCount(1)
+  await page.getByRole('button', { name: 'Unsave BAW700W' }).click()
+  await expect(page.getByText('No saved routes yet')).toBeVisible()
+  await page.getByRole('button', { name: 'Explore routes' }).click()
+  await page.getByRole('button', { name: 'Random route' }).click()
+  await expect(page.locator('.selected .carrier small')).not.toHaveText('BAW700W')
+  await page.getByText('Route details').click()
+  await expect(page.getByText('Example observation · UTC')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('dialog')).not.toBeVisible()
+})
+test('mobile list, map and filters', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  await page.locator('.card').nth(1).click()
+  await expect(page.locator('.strip')).toContainText('SIA207')
+  await expect(page.locator('.pin').first()).toBeVisible()
+  await page.getByRole('button', { name: 'Filters' }).click()
+  await page.getByRole('button', { name: 'Aircraft All aircraft' }).click()
+  await page.getByRole('option', { name: 'All A350 variants' }).click()
+  await page.getByRole('button', { name: 'Show 261 routes' }).click()
+  await expect(page.locator('h1')).toHaveText('261 routes')
+  expect(await page.evaluate(() => document.body.scrollWidth)).toBe(390)
+})
+
+test('SimBrief opens a new tab for the selected flight without changing the explorer', async ({ page, context }) => {
+  // Capture the real popup navigation without requiring an external account.
+  await context.route('https://dispatch.simbrief.com/**', (route) =>
+    route.fulfill({ contentType: 'text/html', body: '<title>Dispatch</title>' }),
+  )
+  await page.goto('/')
+  const link = page.getByRole('link', { name: /Open in SimBrief/ })
+  const original = page.url()
+  const popup = page.waitForEvent('popup')
+  await link.click()
+  const tab = await popup
+  await tab.waitForLoadState()
+  const url = new URL(tab.url())
+  expect(url.origin + url.pathname).toBe('https://dispatch.simbrief.com/options/custom')
+  expect(Object.fromEntries(url.searchParams)).toEqual({
+    airline: 'BAW', callsign: 'BAW700W', fltnum: '700', orig: 'EGLL', dest: 'LOWW',
+    type: 'A320', deph: '12', depm: '02', steh: '1', stem: '44',
+  })
+  expect(await tab.evaluate(() => window.opener)).toBeNull()
+  await tab.close()
+  expect(page.url()).toBe(original)
+
+  await page.locator('.card').filter({ hasText: 'SIA207' }).click()
+  const second = new URL((await link.getAttribute('href'))!)
+  expect(Object.fromEntries(second.searchParams)).toMatchObject({
+    type: 'A359', orig: 'WSSS', dest: 'YMML', callsign: 'SIA207', deph: '00', depm: '15',
+  })
+  await page.locator('.card').filter({ hasText: 'QTR4LA' }).click()
+  await page.getByText('Route details').click()
+  const details = page.getByRole('dialog').getByRole('link', { name: /Open in SimBrief/ })
+  await expect(details).toHaveAttribute('target', '_blank')
+  const third = new URL((await details.getAttribute('href'))!)
+  expect(third.searchParams.get('type')).toBe('A35K')
+  expect(third.searchParams.get('callsign')).toBe('QTR4LA')
+  expect(third.searchParams.has('fltnum')).toBe(false)
+})
+
+test('link previews have absolute image URLs before JavaScript runs', async ({ request, baseURL }) => {
+  const html = await request.get('/', { headers: { 'User-Agent': 'Discordbot/2.0' } })
+  expect(html.ok()).toBeTruthy()
+  const body = await html.text()
+  const origin = new URL(baseURL!).origin
+  expect(body).toContain('property="og:url" content="' + origin + '/"')
+  expect(body).toContain('property="og:image" content="' + origin + '/routeviasim.png"')
+  expect(body).toContain('name="twitter:image" content="' + origin + '/routeviasim.png"')
+  const image = await request.get('/routeviasim.png')
+  expect(image.headers()['content-type']).toBe('image/png')
+  const png = await image.body()
+  expect(png.readUInt32BE(16)).toBe(1200)
+  expect(png.readUInt32BE(20)).toBe(630)
+})
