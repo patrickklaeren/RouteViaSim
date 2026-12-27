@@ -3,7 +3,7 @@ test('browse, filter, swap and reset', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (err) => errors.push(err.message))
   await page.goto('/')
-  await expect(page.locator('h1')).toHaveText('4,630 routes')
+  await expect(page.locator('h1')).toHaveText('5,411 routes')
   await expect(page.locator('.leaflet-tile').first()).toBeVisible()
   await page.getByRole('button', { name: 'Aircraft All aircraft' }).click()
   await page.getByRole('option', { name: /Airbus A350-1000/ }).click()
@@ -22,7 +22,7 @@ test('browse, filter, swap and reset', async ({ page }) => {
   await page.getByRole('option', { name: 'Under 1 hour' }).click()
   await expect(page.locator('h1')).toHaveText('0 routes')
   await page.getByRole('button', { name: 'Clear filters' }).click()
-  await expect(page.locator('h1')).toHaveText('4,630 routes')
+  await expect(page.locator('h1')).toHaveText('5,411 routes')
   expect(errors).toEqual([])
 })
 test('saved flights persist, random selection opens details', async ({ page }) => {
@@ -35,11 +35,59 @@ test('saved flights persist, random selection opens details', async ({ page }) =
   await expect(page.getByText('No saved routes yet')).toBeVisible()
   await page.getByRole('button', { name: 'Explore routes' }).click()
   await page.getByRole('button', { name: 'Random route' }).click()
-  await expect(page.locator('.selected .carrier small')).not.toHaveText('BAW700W')
+  await expect(page.locator('.selected .carrier small')).not.toContainText('BAW700W')
   await page.getByText('Route details').click()
   await expect(page.getByText('Example observation · UTC')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(page.locator('dialog')).not.toBeVisible()
+})
+
+test('find the new variants by name or ICAO and dispatch the matching example', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.goto('/')
+  for (const [query, label, total, call, flight, profile, period] of [
+    ['A320N', 'A320neo', 610, 'DLH1U', 'LH907', 'A20N', 'December 2019'],
+    ['A330-300GE', 'A330-300 GE', 144, 'EIN105', 'EI105', '347385_1731589289356', 'December 2019'],
+    ['A21N', 'A321LR', 20, 'EIN11J', 'EI115', '347385_1706702257237', 'December 2019'],
+    ['A330-743L', 'Beluga XL', 7, 'BGA113J', '', '347385_1682711188994', 'November 2021'],
+  ] as const) {
+    await page.getByRole('button', { name: 'Aircraft All aircraft' }).click()
+    await page.getByPlaceholder('Search aircraft').fill(query)
+    await page.getByRole('option', { name: new RegExp(label) }).click()
+    await expect(page.locator('h1')).toHaveText(total + ' routes')
+    await expect(page.locator('.selected .meta b')).toHaveText(label)
+    await expect(page.locator('.selected .carrier small')).toHaveText(flight ? flight + ' · ' + call : call)
+    const url = new URL((await page.locator('.strip .simbrief').getAttribute('href'))!)
+    expect(url.searchParams.get('callsign')).toBe(call)
+    expect(url.searchParams.get('type')).toBe(profile)
+    expect(url.searchParams.get('fltnum')).toBe(flight ? flight.slice(2) : null)
+    await page.getByText('Route details').click()
+    const dialog = page.getByRole('dialog')
+    await expect(dialog).toContainText(period)
+    await expect(dialog).toContainText(flight ? 'Flight ' + flight : 'No commercial flight number')
+    await dialog.getByRole('button', { name: 'Copy flight' }).click()
+    const copied = await page.evaluate(() => navigator.clipboard.readText())
+    expect(copied).toContain('Callsign ' + call)
+    if (flight) expect(copied).toContain('Flight ' + flight)
+    else expect(copied).toContain('LFBO → EDHI')
+    await page.keyboard.press('Escape')
+    await page.getByRole('button', { name: 'Clear Aircraft' }).click()
+  }
+})
+
+test('Beluga XL route stays distinct from the A330-300 on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 })
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Filters' }).click()
+  await page.getByRole('button', { name: 'Aircraft All aircraft' }).click()
+  await page.getByRole('option', { name: /Beluga XL/ }).click()
+  await page.getByRole('button', { name: 'Arrival Any airport' }).click()
+  await page.getByPlaceholder('Search arrival').fill('CEG')
+  await page.getByRole('option', { name: /Hawarden/ }).click()
+  await page.getByRole('button', { name: 'Show 2 routes' }).click()
+  await expect(page.locator('article')).toHaveCount(2)
+  await expect(page.locator('.selected .journey b').last()).toHaveText('EGNR')
+  expect(await page.evaluate(() => document.body.scrollWidth)).toBe(360)
 })
 test('mobile list, map and filters', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })

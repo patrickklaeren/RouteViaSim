@@ -4,6 +4,8 @@ import { arc } from '../src/routes.ts'
 
 const atlas = JSON.parse(readFileSync('public/atlas.json'))
 const airports = JSON.parse(readFileSync('data/airports.json'))
+const routes = ['2019-12', '2021-11'].reduce((n, month) =>
+  n + readFileSync('data/routes-' + month + '.csv', 'utf8').trim().split('\n').length - 1, 0)
 const mark = readFileSync('public/mark.svg', 'utf8')
 const font = readFileSync(
   'node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2',
@@ -36,7 +38,7 @@ try {
     </style>
     <canvas width="1200" height="${height}"></canvas>
     <main><header>${mark}<div>RouteVia<span>Sim</span></div></header>
-    <p>Historical routes for <br>flight simulation</p><aside>4,630 ROUTES &nbsp; / &nbsp; DEC 2019</aside></main>`)
+    <p>Historical routes for <br>flight simulation</p><aside>${routes.toLocaleString('en-GB')} ROUTES &nbsp; / &nbsp; 2019 &amp; 2021</aside></main>`)
     await page.evaluate(
       async ({ layers, cities, track }) => {
         await document.fonts.ready

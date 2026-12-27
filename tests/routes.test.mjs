@@ -1,28 +1,62 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { matches, defaults, arc, distance, time, simBriefUrl } from '../src/routes.ts'
+import { matches, defaults, arc, distance, time, simBriefUrl, types } from '../src/routes.ts'
+import { identify } from '../data/variants.mjs'
 
-const rows = readFileSync('data/routes-2019-12.csv', 'utf8')
-  .trim()
-  .split(/\r?\n/)
-  .slice(1)
-  .map((line) => line.split(','))
+const rows = ['2019-12', '2021-11'].flatMap((month) =>
+  readFileSync('data/routes-' + month + '.csv', 'utf8')
+    .trim()
+    .split(/\r?\n/)
+    .slice(1)
+    .map((line) => [...line.split(','), month]),
+)
 const json = (name) => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'))
 
 test('all historical records resolve to airports, timing samples and callsigns', () => {
   const locations = json('locations'),
     carriers = json('carriers'),
     airports = json('airports')
-  assert.equal(rows.length, 4630)
+  assert.deepEqual(
+    Object.fromEntries(Object.entries(Object.groupBy(rows, ([type]) => type)).map(([k, v]) => [k, v.length])),
+    { A320: 4369, A20N: 610, A21N: 20, A333: 144, A337: 7, A359: 230, A35K: 31 },
+  )
   assert.equal(new Set(rows.map((r) => r.slice(0, 4).join())).size, rows.length)
-  for (const [type, prefix, a, b, days, count, call, first, last, minutes, start, end] of rows) {
-    assert.ok(['A320', 'A359', 'A35K'].includes(type))
+  for (const [type, prefix, a, b, days, count, call, first, last, minutes, start, end, flight, month] of rows) {
+    assert.ok(Object.hasOwn(types, type))
     assert.ok(a !== b && locations[a] && locations[b] && airports[a] && airports[b])
     assert.ok(carriers[prefix] && call.startsWith(prefix))
     assert.ok(+days >= 3 && +count >= +days && +minutes > 0)
     assert.ok(first <= start.slice(0, 10) && last >= start.slice(0, 10) && start < end)
+    assert.ok([first, last, start, end].every((date) => date.startsWith(month)))
+    assert.ok(!flight || /^[A-Z0-9]{2}\d{1,4}$/.test(flight))
+    if (type === 'A21N') assert.ok(flight)
+    if (type === 'A337') {
+      assert.match(call, /^BGA\d{3}[IJ]$/)
+      assert.equal(flight, '')
+    }
   }
+})
+test('variant inference rejects other engines, unrelated neos and the original Beluga', () => {
+  assert.equal(identify('2019-12', 'A333', 'EIN105', 'EIDW', 'KJFK', 'EI105').model, 'A333')
+  assert.equal(identify('2019-12', 'A333', 'DLH401', 'KJFK', 'EDDF', 'LH401'), undefined)
+  const uid = 'f7de16c6-cbb9-401c-aad0-17653063a686'
+  const lr = ['2019-12', '', 'EIN11J', 'EIDW', 'KPHL', '', uid]
+  assert.deepEqual(identify(...lr), { model: 'A21N', flight: 'EI115' })
+  for (const [position, value] of [[0, '2021-11'], [1, 'A332'], [4, 'KBOS'], [5, 'EI114'], [6, 'unknown']])
+    assert.equal(identify(...lr.with(position, value)), undefined)
+  assert.equal(identify('2019-12', 'A21N', 'TAP552', 'LPPT', 'EDDM', 'TP552', uid), undefined)
+  assert.equal(identify('2021-11', 'A3ST', 'BGA113J', 'LFBO', 'EDHI', ''), undefined)
+  assert.equal(identify('2021-11', '', 'BGA114D', 'LFBO', 'EGNR', ''), undefined)
+})
+test('flight numbers improve coverage without promoting apparent multi-leg examples', () => {
+  const find = (key) => rows.find((r) => r.slice(0, 4).join() === key)
+  assert.equal(find('A320,AFR,LFPG,EGLL')[12], 'AF1780')
+  assert.equal(find('A320,JBU,KEWR,KJFK')[12], '')
+  assert.equal(find('A20N,IGO,VECC,VOBL')[12], '')
+  assert.equal(find('A20N,CTV,YPPH,WMKK'), undefined)
+  assert.equal(find('A21N,JBU,KJFK,EGLL')[12], 'B67')
+  assert.equal(find('A333,EIN,EIDW,KJFK')[12], 'EI105')
 })
 test('aircraft, prefix, direction and half-open duration ranges', () => {
   const r = { type: 'A359', prefix: 'FIN', from: { code: 'EFHK' }, to: { code: 'VHHH' }, minutes: 120 }
@@ -30,6 +64,11 @@ test('aircraft, prefix, direction and half-open duration ranges', () => {
     matches(r, { ...defaults, type: 'A350', prefix: 'FIN', duration: '2-4', from: 'EFHK', to: 'VHHH' }),
   )
   assert.ok(matches({ ...r, type: 'A35K' }, { ...defaults, type: 'A350' }))
+  for (const type of ['A320', 'A20N', 'A21N', 'A333', 'A337']) {
+    assert.ok(!matches({ ...r, type }, { ...defaults, type: 'A350' }))
+    assert.ok(matches({ ...r, type }, { ...defaults, type }))
+  }
+  assert.ok(!matches({ ...r, type: 'A20N' }, { ...defaults, type: 'A320' }))
   for (const f of [
     { duration: '1-2' },
     { type: 'A320' },

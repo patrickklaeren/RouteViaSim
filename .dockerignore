@@ -10,4 +10,5 @@
 !data/
 !data/*.json
 !data/routes-2019-12.csv
+!data/routes-2021-11.csv
 !nginx.conf

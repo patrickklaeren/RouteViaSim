@@ -463,6 +463,7 @@ article.selected {
   white-space: nowrap;
 }
 .carrier small {
+  white-space: nowrap;
   font-size: 12px;
   font-weight: 490;
   color: var(--muted);

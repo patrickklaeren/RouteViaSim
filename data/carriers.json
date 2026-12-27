@@ -71,6 +71,10 @@
     "name": "Air Macau",
     "icon": true
   },
+  "ANA": {
+    "name": "All Nippon Airways",
+    "icon": false
+  },
   "ANZ": {
     "name": "Air New Zealand",
     "icon": true
@@ -119,6 +123,10 @@
     "name": "Alitalia",
     "icon": false
   },
+  "AZU": {
+    "name": "Azul Brazilian Airlines",
+    "icon": true
+  },
   "BAW": {
     "name": "British Airways",
     "icon": true
@@ -126,6 +134,10 @@
   "BEL": {
     "name": "Brussels Airlines",
     "icon": true
+  },
+  "BGA": {
+    "name": "Airbus Transport International",
+    "icon": false
   },
   "BKP": {
     "name": "Bangkok Airways",
@@ -213,6 +225,10 @@
   },
   "ETH": {
     "name": "Ethiopian Airlines",
+    "icon": true
+  },
+  "EVA": {
+    "name": "EVA Air",
     "icon": true
   },
   "EWG": {
@@ -327,6 +343,10 @@
     "name": "Kuwait Airways",
     "icon": true
   },
+  "KLM": {
+    "name": "KLM",
+    "icon": true
+  },
   "KNE": {
     "name": "flynas",
     "icon": true
@@ -391,6 +411,10 @@
     "name": "Pakistan International Airlines",
     "icon": true
   },
+  "QFA": {
+    "name": "Qantas",
+    "icon": true
+  },
   "QTR": {
     "name": "Qatar Airways",
     "icon": true
@@ -450,6 +474,10 @@
   "SIA": {
     "name": "Singapore Airlines",
     "icon": true
+  },
+  "SKX": {
+    "name": "SKY Airline Perú",
+    "icon": false
   },
   "SLK": {
     "name": "SilkAir",

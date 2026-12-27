@@ -1838,5 +1838,35 @@
     "city": "Lille/Lesquin",
     "name": "Lille-Lesquin Airport",
     "country": "FR"
+  },
+  "EDHI": {
+    "city": "Hamburg",
+    "name": "Hamburg-Finkenwerder Airport",
+    "country": "DE"
+  },
+  "EGNR": {
+    "city": "Hawarden",
+    "name": "Hawarden Airport",
+    "country": "GB"
+  },
+  "EHRD": {
+    "city": "Rotterdam",
+    "name": "Rotterdam The Hague Airport",
+    "country": "NL"
+  },
+  "ESPA": {
+    "city": "Luleå",
+    "name": "Luleå Airport",
+    "country": "SE"
+  },
+  "LTFE": {
+    "city": "Bodrum",
+    "name": "Milas Bodrum International Airport",
+    "country": "TR"
+  },
+  "RCSS": {
+    "city": "Taipei City",
+    "name": "Taipei Songshan Airport",
+    "country": "TW"
   }
 }

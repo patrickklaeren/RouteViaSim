@@ -4,7 +4,7 @@ export default defineConfig({
   plugins: [vue()],
   build: {
     rolldownOptions: {
-      output: { codeSplitting: { groups: [{ name: 'observations', test: /routes-2019-12\.csv/ }] } },
+      output: { codeSplitting: { groups: [{ name: 'observations', test: /routes-\d{4}-\d{2}\.csv/ }] } },
     },
   },
 })

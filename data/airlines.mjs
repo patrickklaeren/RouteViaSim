@@ -1,7 +1,9 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync } from 'node:fs'
 const directory = 'node_modules/soaring-symbols/dist/'
 const catalogue = JSON.parse(readFileSync(directory + 'airlines.json'))
-const rows = readFileSync('data/routes-2019-12.csv', 'utf8').trim().split('\n').slice(1)
+const rows = ['2019-12', '2021-11'].flatMap((month) =>
+  readFileSync('data/routes-' + month + '.csv', 'utf8').trim().split('\n').slice(1),
+)
 const prefixes = new Set(rows.map((row) => row.split(',')[1]))
 // Historical names, callsign aliases and carriers missing from the current catalogue.
 // Leave uncertain identifiers as codes rather than guessing at an operator.
@@ -11,6 +13,7 @@ const names = {
   AFL: 'Aeroflot',
   AIJ: 'Interjet',
   AWC: 'Titan Airways',
+  BGA: 'Airbus Transport International',
   BTK: 'Batik Air',
   CAW: 'Comair',
   CHB: 'West Air',
@@ -45,6 +48,7 @@ const names = {
   SFJ: 'StarFlyer',
   SGQ: 'SaudiGulf Airlines',
   SHT: 'British Airways Shuttle',
+  SKX: 'SKY Airline Perú',
   SLK: 'SilkAir',
   SVR: 'Ural Airlines',
   TGG: 'Tigerair Australia',

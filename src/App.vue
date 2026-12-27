@@ -27,7 +27,7 @@ import {
   ChevronRight,
 } from '@lucide/vue'
 import { airports, carriers, routes } from './catalogue'
-import { time, matches, defaults, types, durations, simBriefUrl, type Route, type Filters } from './routes'
+import { time, matches, defaults, types, shortType, durations, simBriefUrl, type Route, type Filters } from './routes'
 import Picker from './Picker.vue'
 import RouteMap from './RouteMap.vue'
 
@@ -79,7 +79,10 @@ const filters = ref<Filters>({ ...defaults })
 const active = computed(() => Object.values(filters.value).filter(Boolean).length)
 const models = [
   { id: 'A350', label: 'All A350 variants' },
-  ...Object.entries(types).map(([id, label]) => ({ id, label, hint: id })),
+  ...Object.keys(types).map((key) => {
+    const id = key as keyof typeof types
+    return { id, label: types[id], hint: id, short: shortType(id), term: types[id].replaceAll(' ', '') }
+  }),
 ]
 const operators = Object.entries(carriers)
   .map(([id, item]) => ({ id, label: item.name, hint: id }))
@@ -192,7 +195,8 @@ async function copy(text: string) {
 function brief(r: Route) {
   return [
     r.airline,
-    r.callsign,
+    ...(r.flight ? ['Flight ' + r.flight] : []),
+    'Callsign ' + r.callsign,
     types[r.type],
     r.from.code + ' → ' + r.to.code,
     r.start + ' UTC to ' + r.end + ' UTC',
@@ -201,6 +205,7 @@ function brief(r: Route) {
   ].join(' · ')
 }
 const count = (n: number) => n.toLocaleString('en-GB')
+const month = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
 </script>
 <template>
   <header>
@@ -215,8 +220,8 @@ const count = (n: number) => n.toLocaleString('en-GB')
     </nav>
     <div class="head-right">
       <div class="utc"><i />{{ clock }} UTC</div>
-      <button class="dataset" @click="details(true)" aria-label="About the December 2019 data">
-        <Database />Dec 2019<Info :size="14" />
+      <button class="dataset" @click="details(true)" aria-label="About the historical data">
+        <Database />2019 &amp; 2021<Info :size="14" />
       </button>
       <button class="primary random" @click="random" :disabled="!results.length" aria-label="Random route">
         <Shuffle /><span>Random route</span>
@@ -225,7 +230,7 @@ const count = (n: number) => n.toLocaleString('en-GB')
   </header>
   <div class="mobile-bar">
     <button @click="showFilters = !showFilters"><SlidersHorizontal /> Filters {{ active || '' }}</button>
-    <button @click="details(true)">Dec 2019 <Info :size="14" /></button>
+    <button @click="details(true)">2019 &amp; 2021 <Info :size="14" /></button>
     <button @click="showMap = !showMap">
       <component :is="showMap ? List : MapIcon" />{{ showMap ? 'List' : 'Map' }}
     </button>
@@ -238,7 +243,7 @@ const count = (n: number) => n.toLocaleString('en-GB')
     <Picker label="Arrival" placeholder="Any airport" :options="ports" v-model="filters.to" searchable
       ><PlaneLanding
     /></Picker>
-    <Picker label="Aircraft" placeholder="All aircraft" :options="models" v-model="filters.type"
+    <Picker label="Aircraft" placeholder="All aircraft" :options="models" v-model="filters.type" searchable
       ><Plane
     /></Picker>
     <Picker
@@ -284,7 +289,8 @@ const count = (n: number) => n.toLocaleString('en-GB')
             <span class="carrier">
               <img v-if="r.icon" :src="'/carriers/' + r.prefix + '.svg'" alt="" />
               <b v-else class="monogram">{{ r.prefix }}</b>
-              <strong>{{ r.airline }}</strong><small>{{ r.callsign }}</small>
+              <strong>{{ r.airline }}</strong>
+              <small><template v-if="r.flight">{{ r.flight }} · </template>{{ r.callsign }}</small>
             </span>
             <span class="journey">
               <span
@@ -298,7 +304,7 @@ const count = (n: number) => n.toLocaleString('en-GB')
               >
             </span>
             <span class="meta"
-              ><b>{{ r.type === 'A320' ? 'A320ceo' : types[r.type].slice(7) }}</b>
+              ><b>{{ shortType(r.type) }}</b>
               <span><Clock3 />{{ time(r.minutes) }}</span
               ><span><MoveHorizontal />{{ count(r.distance) }} nm</span>
             </span>
@@ -358,16 +364,18 @@ const count = (n: number) => n.toLocaleString('en-GB')
       <template v-if="about">
         <h2>About the data</h2>
         <p>
-          These {{ count(routes.length) }} route combinations were tracked in December 2019. Each appeared on
-          at least three UTC dates with both endpoints within 10 km of the inferred airports.
+          These {{ count(routes.length) }} routes come from December 2019, with JetBlue A321LR and Beluga XL
+          flights from November 2021. Each appeared on at least three UTC dates with both tracking endpoints
+          within 10 km of the inferred airports.
         </p>
         <p>
           Callsigns suggest an airline. They can differ from commercial flight numbers and may reflect leased
           aircraft. Coverage varies and airport matches can be wrong.
         </p>
         <p>
-          A320 excludes the neo. A359 includes the A350-900ULR, which cannot be separated here. A35K is the
-          A350-1000.
+          A320ceo and A320neo are separate. A359 includes the A350-900ULR. We infer GE engines from
+          A330-300 fleets, the A321LR from published services and the Beluga XL from Airbus callsigns.
+          Flight numbers come from tracking data or published A321LR services.
         </p>
         <p>
           Duration is the middle observed tracking time, rounded to minutes. The map and distance use a great
@@ -387,8 +395,9 @@ const count = (n: number) => n.toLocaleString('en-GB')
           <h2>{{ current.airline }}</h2>
         </div>
         <p>
-          {{ types[current.type] }} · {{ current.type }} · {{ current.callsign }}
-          <template v-if="current.flight"> · {{ current.flight }}</template>
+          {{ types[current.type] }} · {{ current.type }}<br />
+          <template v-if="current.flight">Flight <strong>{{ current.flight }}</strong> · </template>
+          Callsign <strong>{{ current.callsign }}</strong>
         </p>
         <div class="stop" v-for="(a, i) in [current.from, current.to]" :key="a.code">
           <component :is="i ? PlaneLanding : PlaneTakeoff" />
@@ -407,8 +416,11 @@ const count = (n: number) => n.toLocaleString('en-GB')
           {{ current.count }} observations across {{ current.days }} days, {{ current.first.slice(8) }}–{{
             current.last.slice(8)
           }}
-          December 2019. Airline inferred from {{ current.prefix }}.
+          {{ month.format(new Date(current.first)) }}. Airline inferred from {{ current.prefix }}.
         </p>
+        <p v-if="current.type === 'A333'">GE engines inferred from the airline’s A330-300 fleet.</p>
+        <p v-else-if="current.type === 'A21N'">A321LR and flight number matched to a published service.</p>
+        <p v-else-if="current.type === 'A337'">Beluga XL inferred from the Airbus callsign. No commercial flight number was recorded.</p>
         <div class="actions">
           <a class="primary simbrief" :href="dispatchUrl" target="_blank" rel="noopener noreferrer"
             aria-label="Open in SimBrief (new tab)">Open in SimBrief <ArrowUpRight /></a>

@@ -1,5 +1,22 @@
-export const types = { A320: 'Airbus A320ceo', A359: 'Airbus A350-900', A35K: 'Airbus A350-1000' }
+export const types = {
+  A320: 'Airbus A320ceo',
+  A20N: 'Airbus A320neo',
+  A21N: 'Airbus A321LR',
+  A333: 'Airbus A330-300 GE',
+  A337: 'Airbus Beluga XL (A330-743L)',
+  A359: 'Airbus A350-900',
+  A35K: 'Airbus A350-1000',
+}
 export type Model = keyof typeof types
+export const shortType = (type: Model) => type === 'A337' ? 'Beluga XL' : types[type].replace('Airbus ', '')
+
+// iniBuilds shared SimBrief profiles. The base ICAO codes alone don't select
+// the LR or GE configuration, and the Beluga XL requires a custom airframe.
+const airframes: Partial<Record<Model, string>> = {
+  A21N: '347385_1706702257237',
+  A333: '347385_1731589289356',
+  A337: '347385_1682711188994',
+}
 export type Airport = {
   code: string
   iata: string
@@ -35,7 +52,7 @@ export function simBriefUrl(route: Route) {
   const params = new URLSearchParams({
     orig: route.from.code,
     dest: route.to.code,
-    type: route.type,
+    type: airframes[route.type] ?? route.type,
     airline: route.prefix,
     callsign: route.callsign,
     deph,
@@ -60,7 +77,7 @@ export const durations = [
 export function matches(r: Route, f: Filters) {
   const range = durations.find((d) => d.id === f.duration)
   return (
-    (!f.type || r.type === f.type || (f.type === 'A350' && r.type !== 'A320')) &&
+    (!f.type || r.type === f.type || (f.type === 'A350' && (r.type === 'A359' || r.type === 'A35K'))) &&
     (!f.prefix || r.prefix === f.prefix) &&
     (!f.from || r.from.code === f.from) &&
     (!f.to || r.to.code === f.to) &&
